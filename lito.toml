@@ -1,0 +1,8 @@
+[package]
+name = "lito-appimage"
+version = "0.1.0"
+license = "MIT OR Apache-2.0"
+authors = ["hypengw <hypengwip@gmail.com>"]
+
+[script]
+supports = ["pack"]
