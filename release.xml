@@ -1,0 +1,10 @@
+<release version="0.1.0" date="2026-12-15">
+  <description>
+    <ul>
+      <li>Build Linux AppImages from a binary target or a temporary installation tree with lito pack.</li>
+      <li>Bundle shared library dependencies and set ELF RUNPATH entries relative to $ORIGIN.</li>
+      <li>Support custom AppRun launchers, desktop entries, and icons.</li>
+      <li>Optionally generate zsync update metadata and a separate archive of debug symbols.</li>
+    </ul>
+  </description>
+</release>
